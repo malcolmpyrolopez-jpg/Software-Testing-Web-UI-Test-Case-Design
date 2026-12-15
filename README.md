@@ -55,7 +55,7 @@ Each test case contains the following information:
 ## Project Files
 
 - `QATesting_Assignment.xlsx` – Contains the 25 documented test cases, assignment overview, and component requirements.
-- `QATesting_Assignment.pdf` – Assignment instructions and test case documentation.
+- `Lopez, Malcolm Pyro C._SOFTEST_Midterm Exam.pdf` – Assignment instructions and test case documentation.
 
 ## Learning Outcomes
 
