@@ -1,4 +1,4 @@
-# QA-Practice-test-cases – Web UI Test Cases
+# Software Testing – Web UI Test Case Design
 
 ## Project Overview
 This repository contains a manual software testing project conducted using [QA Practice](https://www.qa-practice.com/). The project focuses on designing and documenting test cases to verify the functionality, validation, and user interactions of different web UI elements.
